@@ -7,9 +7,3 @@
 * QR code scan support.
 * Match images and QR codes simultaneously
 * White Label.
-
-<b>TODO</b>
-* Insert images from URL.
-* Scan up to 4 QR / bar codes at a time.
-* Define you matching areas: Regions of Interest. 
-* Text recognition
